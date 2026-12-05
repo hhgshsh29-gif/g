@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Ponte Local</string>
+    <string name="accessibility_service_label">Ponte Local — Automação</string>
+    <string name="accessibility_service_description">Permite ler a árvore da tela com coordenadas (ocultando senhas e tokens), executar toques, digitação, gestos, teclas Voltar/Início e capturar tela quando a Ponte Local estiver ligada pelo usuário.</string>
+
+    <string name="nav_bridge">Ponte</string>
+    <string name="nav_permissions">Permissões</string>
+    <string name="nav_agents">AGENTS.md</string>
+    <string name="nav_history">Histórico</string>
+
+    <string name="bridge_status_online">ATIVA</string>
+    <string name="bridge_status_offline">DESLIGADA</string>
+    <string name="bridge_bind_address">127.0.0.1:3090</string>
+    <string name="bridge_stop_all">Parar tudo</string>
+    <string name="bridge_start">Ligar ponte</string>
+    <string name="bridge_stop">Desligar ponte</string>
+
+    <string name="token_section_title">Token da sessão</string>
+    <string name="token_required_hint">Exigido em toda chamada HTTP (Authorization: Bearer)</string>
+    <string name="token_copy">Copiar token</string>
+    <string name="token_rotate">Gerar novo</string>
+    <string name="token_reveal">Mostrar</string>
+    <string name="token_hide">Ocultar</string>
+    <string name="token_offline_placeholder">Ligue a ponte para gerar um token aleatório</string>
+
+    <string name="agents_copy_button">Copiar AGENTS.md</string>
+    <string name="agents_export_button">Salvar arquivo</string>
+    <string name="agents_copied_feedback">AGENTS.md copiado para a área de transferência</string>
+    <string name="token_copied_feedback">Token copiado (nunca exposto via ponte)</string>
+
+    <string name="saf_add_folder">Autorizar pasta</string>
+    <string name="saf_empty_hint">Nenhuma pasta autorizada. Adicione pasta por pasta via Storage Access Framework.</string>
+    <string name="history_empty_hint">Nenhuma ação registrada ainda. Toda chamada que altera o aparelho ou é bloqueada aparece aqui.</string>
+    <string name="history_clear">Limpar histórico</string>
+
+    <string name="notification_channel_bridge_name">Ponte Local ativa</string>
+    <string name="notification_channel_bridge_desc">Exibe o status da ponte HTTP local e o botão de emergência Parar tudo.</string>
+    <string name="notification_channel_alerts_name">Notificações da ponte</string>
+    <string name="notification_channel_alerts_desc">Notificações e solicitações de confirmação disparadas via Ponte Local.</string>
+    <string name="notification_bridge_title">Ponte Local ativa em 127.0.0.1:3090</string>
+    <string name="notification_bridge_text">Acesso protegido por token aleatório. Toque em Parar tudo para encerrar imediatamente.</string>
+</resources>

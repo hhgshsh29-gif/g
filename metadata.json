@@ -1,0 +1,6 @@
+{
+  "name": "Ponte Local",
+  "description": "Ponte HTTP local (127.0.0.1:3090) para automação segura do aparelho via OpenCode e curl.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
